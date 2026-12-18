@@ -193,3 +193,492 @@ Your information: we collect the account, contact and billing information needed
 ClipTavera is operated under the direction of its founder. Operations are coordinated on Muse, our AI operations system, directed by Jeremy Mills. Drafts are quality-sampled by human review under the service's published accuracy protocol.
 
 Last updated November 13, 2026. Operated by Apex Grid Engineering PLLC.
+
+
+## Page: How to turn a podcast episode into short-form video clips
+
+URL: https://cliptavera.com/podcast-episode-into-clips.html
+
+
+ClipTavera — How to Turn a Podcast Episode Into Short-Form Video Clips
+
+
+The short answer
+
+
+To turn a podcast episode into short-form clips, select self-contained moments — a sharp opinion, story beat, or one-line lesson — cut each at a stated timecode, and add a hook and caption from the speaker's own words. ClipTavera requires a rights attestation first and delivers drafts for approval; nothing is published automatically.
+
+
+Why a full episode is the wrong unit of work
+
+
+A podcast episode is built for listeners who already chose to spend time with you. A short-form clip has a different job: it has to make sense, and make a point, for someone who has never heard the show and gives it a few seconds. That is why "chop the episode into pieces" produces weak clips. The pieces that work are not evenly spaced segments — they are self-contained moments: a claim someone can agree or argue with, a story with a turn in it, a lesson stated in one clean line, a question answered completely.
+
+
+The practical consequence is that turning an episode into clips is a selection problem before it is an editing problem. Editing a moment nobody would stop for just gives you a polished clip nobody stops for. ClipTavera's workflow is built around that order of operations: find the moment first, shape it second, and keep the creator in control of what actually leaves the studio.
+
+
+Step 1: Start with a recording you own — and say so on the record
+
+
+ClipTavera works only on recordings the customer owns or is authorized to repurpose. Before any processing begins, every source passes a structured rights attestation. For a podcast episode, that attestation states:
+
+
+What the recording is and when it was recorded.
+
+
+Your rights basis — your own recording, a licence, client authorization, or a specific public-domain basis.
+
+
+Every guest or other third party who appears, with confirmation that your basis covers them.
+
+
+Every piece of music or other third-party material in the episode — an intro theme, a licensed bed, a quoted clip — with the basis for each.
+
+
+Processing does not start until the attestation is complete. ClipTavera does not certify your rights claim and cannot detect hidden rights problems; if a source shows an evident rights problem, it is returned unprocessed rather than guessed at. This gate is not paperwork for its own sake. A podcast episode is exactly the kind of recording where rights get complicated — a guest's appearance, a producer's theme music, a sponsor read — and it is far cheaper to surface that before clips are drafted than after they are published.
+
+
+One more boundary worth knowing: you cannot send a link to someone else's episode as a shortcut. ClipTavera never scrapes or rips third-party content. A link is only ever used where it points to your own recording and a platform-permitted method can retrieve it — and the same attestation still applies.
+
+
+Step 2: Find the moments worth clipping
+
+
+With the rights gate cleared, the episode is reviewed for moments that can carry a short on their own. In ClipTavera's terms, the strongest candidates are:
+
+
+The turning point — the moment a story changes direction, where a decision, failure or surprise lands.
+
+
+The lesson in one line — a complete, quotable takeaway a listener could repeat without the surrounding context.
+
+
+The strong claim — an opinion stated plainly enough that a viewer can react to it in the first seconds.
+
+
+The self-contained answer — a question raised and fully answered inside a short span, so the clip never strands the viewer mid-thought.
+
+
+Each proposed moment is recorded with its timecode in the source. That traceability is a hard rule, not a nicety: every hook and quote in a ClipTavera draft must trace to the source at a stated timecode, in the speaker's own words. If a draft ever misattributes words to the wrong speaker, cites a timecode that does not contain them, or distorts the meaning, it is corrected and re-delivered as a clearly marked new version for fresh review — the original is never silently replaced.
+
+
+Step 3: Shape each moment into a clip draft
+
+
+A selected moment becomes a draft package, not just a cut. For each clip, the draft includes:
+
+
+The suggested short itself — the moment framed as a vertical short-form clip concept, with its in and out points set by the timecodes.
+
+
+A hook — an opening line drawn from, or faithful to, what the speaker actually said, designed to earn the first seconds without inventing a claim the episode never made.
+
+
+Caption drafts — platform-ready caption text written in a consistent brand voice. Depending on plan, that is a caption draft for one platform (Starter) or for up to three platforms per clip (Studio and Team).
+
+
+Rendered vertical-clip drafts — on Studio and Team plans, selected clips are also rendered as vertical video drafts, within a published monthly quota. Clip drafts, hooks and captions are the core deliverable at every tier; rendered clips are the plan-dependent extra.
+
+
+Everything in this package is a draft. The wording "draft" is load-bearing at ClipTavera: it means the asset has not been approved by you, and unapproved assets do not get exported for use, let alone published.
+
+
+Step 4: Review, revise, approve — publishing stays in your hands
+
+
+The final step belongs to the creator. You review the cut list in the review room, preview each clip draft, request revisions where the framing or caption voice is off, and approve the specific deliverables you want to export. ClipTavera does not publish, post or schedule anything by default. Any external publishing would require an explicit connection and your approval — it is not part of the standard service.
+
+
+That approval step is also where accuracy gets its second check. Because every hook is timecode-traced, you can jump straight to the source moment and confirm the clip says what you actually said, in context, before it represents you in public.
+
+
+What this looks like in practice
+
+
+The ClipTavera demo shows the shape of this workflow using a fictional interview and fictional sample moments — a "turning point" clip, a "lesson in one line" clip, caption drafts and an approval queue. Those samples are illustrative only: they are not customer results, not real recordings, and not a guarantee of output. ClipTavera is currently pre-launch — it is not yet taking payments or processing customer media — so the honest way to evaluate the workflow today is to walk the demo and read the terms, not to look for a results gallery that does not exist yet.
+
+
+Plans, briefly
+
+
+Pre-launch test pricing is Starter at $49/mo (up to 2 source recordings monthly, clip moments, timecodes, hooks and a caption draft per clip for 1 platform), Studio at $99/mo (up to 6 sources monthly, rendered vertical-clip drafts within a published quota, captions for up to 3 platforms), and Team at $199/mo (up to 15 sources monthly, multiple brand voice profiles, priority queue). A source recording counts up to 90 minutes; longer sources count pro-rata. Every plan carries the same rights gate, the same accuracy standard and the same correction remedy — plans differ on volume and breadth, never on trust. No payment collection is connected yet.
+
+
+Frequently asked questions
+
+
+Can ClipTavera clip a podcast episode from a link I paste in?
+
+
+No — not as a way around the rights gate. ClipTavera never scrapes or rips third-party content. A link is only used where it points to your own recording and a platform-permitted method can retrieve it, and you still complete the same rights attestation for that source.
+
+
+My episodes have guests. Can those episodes be clipped?
+
+
+Yes, provided your attestation covers them. The attestation for each source names every guest or third party appearing and confirms your rights basis covers them. If that basis is missing or unclear for a guest, that source is returned unprocessed rather than clipped on a guess.
+
+
+Will ClipTavera post the finished clips to my accounts?
+
+
+No. Everything is delivered as drafts for your review and approval, and nothing is published, posted or scheduled by default. Publishing, if it is ever used, requires an explicit connection and your approval — it is not part of the standard service.
+
+
+What if a clip draft quotes me saying something I didn't say?
+
+
+That is a defect under ClipTavera's accuracy standard, not a matter of taste. Every hook and quote must trace to your source at a stated timecode. Report it and the draft is investigated, corrected and re-delivered as a clearly marked new version for your fresh review; the original is never silently replaced.
+
+
+Are rendered video clips included on every plan?
+
+
+No. Clip drafts, hooks and captions are the core deliverable at every tier. Rendered vertical-clip drafts are included on Studio and Team, within a published monthly quota (a count and total duration) that is set from measured production cost and published before payments open — never described as unlimited.
+
+
+Keep reading
+
+
+ClipTavera — content repurposing studio
+
+
+how the ClipTavera workflow works
+
+
+ClipTavera plans and pre-launch pricing
+
+
+explore the interactive clip review demo
+
+
+ClipTavera terms, privacy and rights gate
+
+
+how to repurpose a webinar into short clips and social posts
+
+
+clipping a video you own: rights and the approval process
+
+
+## Page: How to repurpose a webinar into short clips and social posts
+
+URL: https://cliptavera.com/repurpose-webinars-interviews.html
+
+
+ClipTavera — How to Repurpose a Webinar Into Short Clips and Social Posts
+
+
+The short answer
+
+
+To repurpose a webinar into short clips and social posts, mine the recording for self-contained moments — a clear answer, demo highlight, or quotable line — then draft each as a clip with a hook and platform-specific caption. ClipTavera requires a rights attestation first and delivers drafts for approval; nothing posts automatically.
+
+
+Why webinars and interviews are the best raw material you already own
+
+
+A one-hour webinar or interview usually contains a handful of moments that are far more valuable than the full recording's replay views suggest: the answer where the speaker finally says the thing plainly, the two minutes where a process clicks, the exchange where an interviewer asks the question your audience actually has. The rest of the recording is context — introductions, transitions, housekeeping — that a replay viewer tolerates but a short-form viewer never will.
+
+
+Repurposing is the discipline of separating those two layers. Done well, one recorded session becomes a library: several short clips, each carrying one complete idea, plus the hooks and captions that let each idea travel on its own. Done badly, it becomes a pile of mid-sentence fragments that make the speakers look worse than the original did. The difference is selection and fidelity — choosing moments that stand alone, and never letting a draft say something the recording didn't.
+
+
+Step 1: Clear the rights before anything is processed
+
+
+Webinars and interviews are multi-party recordings, which makes them the format where rights questions matter most. ClipTavera works only on recordings the customer owns or is authorized to repurpose, and every source passes a structured rights attestation before processing begins. For a webinar or interview, the attestation covers:
+
+
+What the recording is and when it was recorded.
+
+
+Your rights basis — your own recording, a licence, client authorization, or a specific public-domain basis.
+
+
+Every speaker, panellist, interviewee or other third party appearing, with confirmation that your basis covers each of them.
+
+
+Every item of music or other third-party material — intro music, a sponsor segment, a played-in video — with the basis for each.
+
+
+Processing does not start until the attestation is complete. ClipTavera does not certify your rights claim and cannot detect hidden rights problems; if a source shows an evident rights problem, it is returned unprocessed rather than guessed at. Consider what that gate catches in this format specifically: a guest expert who agreed to a live session but never discussed clips, a client interview recorded for internal use, a webinar built on slides or footage a partner supplied. Those are exactly the recordings that should be paused at the gate, not after a clip is already circulating.
+
+
+ClipTavera also never scrapes or rips third-party content. Sending a link to a webinar hosted elsewhere is not a way around the gate — a link is only used where it points to your own recording, retrievable by a method the platform's terms permit, with the same attestation attached.
+
+
+Step 2: Build the cut list — moments, not segments
+
+
+With rights cleared, the recording is reviewed for moments that survive being lifted out of context. For webinars and interviews, the highest-value categories are consistent:
+
+
+The plain-language answer — a question from a host, moderator or attendee, answered completely and clearly. These clip cleanly because the question itself gives the viewer context.
+
+
+The demonstration highlight — the short span where a process, product or method is actually shown working, rather than described around.
+
+
+The quotable line — a speaker's one-sentence framing of an idea, stated in their own words, strong enough to carry a hook.
+
+
+The disagreement or turn — the moment an interview gets interesting: a pushback, a surprise, a change of mind. Handled faithfully, these are the most shareable moments in the recording — and the ones where fidelity matters most, which is why every draft is timecode-traced (see below).
+
+
+Each proposed moment is logged with its timecode in the source, forming a cut list you can review before any clip is shaped. That ordering matters for webinars in particular: the cut list is where you spot that a moment needs its preceding question included, or that a speaker's answer only makes sense with the slide they were pointing at.
+
+
+Step 3: Draft the clips — and the posts that carry them
+
+
+Each approved moment on the cut list becomes a draft package:
+
+
+The clip draft — the moment framed as a short-form clip concept with timecoded in and out points. On Studio and Team plans, selected clips are also delivered as rendered vertical-clip drafts within a published monthly quota.
+
+
+A hook — an opening line faithful to the speaker's own words. Every hook and quote must trace to the source at a stated timecode; a hook that invents a claim the speaker never made is a defect, not a style choice.
+
+
+Caption and post drafts — the social post text that carries the clip, written in a consistent brand voice and adapted per platform: a caption draft for one platform on Starter, or for up to three platforms per clip on Studio and Team. A webinar clip headed for a professional audience and the same moment framed for a short-form feed should not wear identical copy, and the drafts reflect that.
+
+
+If a delivered draft misattributes words to the wrong speaker, cites a timecode that does not contain them, or distorts a speaker's meaning, it is corrected and re-delivered as a clearly marked new version for fresh review — the original is never silently replaced. For interviews, where a draft puts words in a guest's mouth, that correction standard is the difference between a useful library and a liability.
+
+
+Step 4: Approve before anything leaves
+
+
+Every output of this workflow is a draft until you approve it. You review the cut list and the clip, hook and caption drafts, request revisions, and approve the specific deliverables you want to export. ClipTavera does not publish, post or schedule anything by default; any publishing feature would be a separate, explicitly connected, opt-in step — not part of the standard service. For organizations, that approval step is also a brand and compliance checkpoint: the person who owns the webinar series signs off on how its speakers are represented before a single post exists.
+
+
+A note on what exists today
+
+
+ClipTavera is pre-launch: it is not yet taking payments or processing customer media. The public demo illustrates the review workflow with a fictional interview and fictional sample moments — no real recording is uploaded, clipped or published there, and the samples are not customer results or guaranteed output. Pre-launch test pricing is Starter $49/mo (up to 2 source recordings monthly), Studio $99/mo (up to 6 sources, rendered vertical-clip drafts within a published quota, captions for up to 3 platforms) and Team $199/mo (up to 15 sources, multiple brand voice profiles, priority queue). A source counts up to 90 minutes, with longer sources counting pro-rata. Every plan carries the same rights gate, accuracy standard and correction remedy. No payment collection is connected yet.
+
+
+Frequently asked questions
+
+
+Can I repurpose a webinar that features speakers from other companies?
+
+
+Only if your rights basis covers them. The attestation for each source names every speaker or third party appearing and confirms your basis covers each one. If a speaker's appearance isn't covered for repurposing, that source is returned unprocessed rather than clipped on an assumption.
+
+
+What kinds of social posts come with the clips?
+
+
+Each clip draft comes with a hook and caption/post drafts written for the platform it is headed to — a caption draft for one platform on Starter, or up to three platforms per clip on Studio and Team. The posts are drafts in the same sense the clips are: you review and approve them, and ClipTavera does not post them for you by default.
+
+
+Our webinar is longer than 90 minutes. How is it counted?
+
+
+A source recording counts up to 90 minutes under the plan allowances; longer sources count pro-rata against the monthly source allowance. The cut-list workflow is the same regardless of length — longer recordings simply tend to yield more candidate moments to review.
+
+
+Can I send a link to our webinar instead of uploading the file?
+
+
+Not as a way around the rights gate. ClipTavera never scrapes or rips third-party content. A link is only used where it points to your own recording and a platform-permitted method can retrieve it — and the same rights attestation still applies before processing.
+
+
+What happens if a clip draft misquotes one of our speakers?
+
+
+Report it. Under ClipTavera's accuracy standard, every hook and quote must trace to the source at a stated timecode. A misattributed or distorted draft is investigated, corrected and re-delivered as a clearly marked new version for your fresh review; the original is never silently replaced.
+
+
+Keep reading
+
+
+ClipTavera — content repurposing studio
+
+
+how the ClipTavera workflow works
+
+
+ClipTavera plans and pre-launch pricing
+
+
+explore the interactive clip review demo
+
+
+ClipTavera terms, privacy and rights gate
+
+
+how to turn a podcast episode into short-form video clips
+
+
+clipping a video you own: rights and the approval process
+
+
+## Page: Can I legally clip a video I own? Rights & approval process
+
+URL: https://cliptavera.com/rights-approval-drafts-first.html
+
+
+ClipTavera — Can I Legally Clip and Repurpose a Video I Own? Rights and the Approval Process
+
+
+The short answer
+
+
+Yes — if you own a recording or hold authorization covering repurposing, you can have it clipped into short-form drafts. Ownership alone is not enough: guests, music, and other third-party material each need their own basis. ClipTavera requires a rights attestation before processing and delivers drafts for approval; nothing is published by default.
+
+
+Why "I own the video" is the start of the question, not the end
+
+
+This page explains ClipTavera's process. It is not legal advice, and it does not certify anyone's rights in any recording.
+
+
+Owning a recording and holding every right needed to repurpose it are related but different things. A single long-form recording typically bundles several layers of rights at once:
+
+
+The recording itself — who made it, and who owns that master file.
+
+
+The people in it — a guest, interviewee, panellist, student or client whose voice and likeness appear, and whatever basis covers their appearance being reused as clips.
+
+
+Material inside it — theme music, a licensed track, a played-in clip, slides or footage supplied by someone else, each with its own terms.
+
+
+The setting — a recording made for one purpose (an internal session, a client's project) being reused for a very different one (public marketing clips).
+
+
+A clip is a new use, not just a shorter copy. It lifts a person's words out of a long conversation and presents them, under a hook, to an audience that never heard the original. That is precisely the kind of reuse where a basis that covered the original recording may not obviously cover the derivative — and where a distorted edit can misrepresent a speaker even when the underlying rights are fine. ClipTavera's process is built around both halves of that problem: a rights gate before processing, and an approval gate before anything is used.
+
+
+The rights attestation: what ClipTavera asks, and why
+
+
+ClipTavera works only on recordings the customer owns or is authorized to repurpose. For every source, before processing begins, the customer completes a structured attestation stating:
+
+
+What the source is — its title and recording date.
+
+
+The rights basis — the customer's own recording, a licence, client authorization, or a specific public-domain basis.
+
+
+Every third party appearing — every guest, interviewee or other person in the recording, with confirmation that the basis covers them.
+
+
+Every item of third-party material — music and any other material the customer did not create, with the basis for each.
+
+
+An acknowledgement of responsibility — the attestation is the customer's statement, and the customer is responsible for it.
+
+
+Processing does not start until the attestation is complete. Two limits are stated plainly in ClipTavera's terms, because pretending otherwise would be worse than the gate itself: ClipTavera does not certify your rights claim, and it cannot detect hidden rights problems. What the gate does is force the questions to be asked and answered on the record, by the person who actually knows the answers, before work begins. If an attestation is incomplete, or a source shows an evident rights problem, the source is returned unprocessed rather than guessed at. A materially false attestation is grounds for termination for cause and remains the customer's liability.
+
+
+The customer keeps full ownership of everything supplied and everything drafted from it. ClipTavera takes only the limited permission needed to process a source and deliver its drafts — and customer media is never used to train models, and never used in marketing without specific written permission for that asset.
+
+
+What ClipTavera will not do
+
+
+The boundaries are as much a part of the answer as the process:
+
+
+No scraping or ripping. ClipTavera never downloads or extracts third-party content. "I found it online" is not a rights basis.
+
+
+No link loophole. A pasted link is not accepted as a source, except where it identifies your own recording retrievable by a method the platform's terms permit — and the attestation still applies in full.
+
+
+No processing on an incomplete attestation. The gate is a precondition, not a formality completed afterwards.
+
+
+No certifying your claim. The attestation records your basis; it does not convert it into a legal opinion.
+
+
+The second gate: drafts first, approval always
+
+
+Clearing rights answers "may this be clipped?" The approval workflow answers "should this clip, framed this way, represent the speaker?" Everything ClipTavera delivers is a draft until the customer approves it:
+
+
+Drafts, not deliverables-in-the-wild. Clip drafts, hooks and captions are delivered for review. ClipTavera does not publish, post or schedule anything to your accounts by default; any publishing feature would be a separate, disclosed, opt-in feature, not part of the standard service.
+
+
+Timecode traceability. Every hook, quote and caption must trace to the source at a stated timecode, so an approver can check any draft against the original moment in seconds.
+
+
+A real correction remedy. If a draft misattributes words to the wrong speaker or source, cites a timecode that does not contain them, or distorts meaning, it is investigated, corrected and re-delivered as a clearly marked new version for fresh review. The original is never silently replaced.
+
+
+No outcome promises. ClipTavera does not guarantee views, followers, sponsorships, platform acceptance or revenue — approval controls quality and representation, not results.
+
+
+For recordings with guests, this second gate is where their interests get protected in practice: the customer who holds the relationship reviews exactly how a guest's words are framed before anything is exported, and a guest clip that reads wrong in isolation goes back for revision instead of going out.
+
+
+Where things stand today
+
+
+ClipTavera is pre-launch: it is not yet taking payments or processing customer media. The terms summarized on this page are the terms under which the service will operate, published in full on the legal page, and they take effect for a customer when that customer subscribes. The public demo uses a fictional interview and fictional sample moments only — no real recording is processed there. If you are evaluating whether your own recordings qualify, the practical test is the attestation itself: if you can state your basis for the recording, every person in it, and every piece of third-party material in it, you are describing exactly the media ClipTavera is built for. If one of those answers is "I'm not sure," that is the question to resolve first — before any clipping service, not just this one, touches the file.
+
+
+Frequently asked questions
+
+
+I recorded the video myself. Is that enough?
+
+
+It is the strongest starting basis, but the attestation still asks about the layers inside the recording: every guest or other person appearing, and every item of music or other third-party material, each with its own basis. A self-recorded interview with a guest and a licensed theme song has three layers, not one — and all three are attested before processing.
+
+
+Can I clip a video someone else made if I have their permission?
+
+
+That is what the authorization basis is for. The attestation lets you state a licence or client authorization as your rights basis, including confirmation that it covers the people and material in the recording. What does not work is no basis at all: content you merely found or can access is never accepted.
+
+
+Does ClipTavera check or certify that my rights claim is correct?
+
+
+No. ClipTavera records your attestation and screens for incomplete attestations or evident problems, returning those sources unprocessed. It does not certify your claim and cannot detect hidden rights problems — responsibility for the attestation stays with you, which is why the attestation asks for specifics rather than a checkbox.
+
+
+Why is everything a draft? Why not just deliver finished clips?
+
+
+Because a clip is a representation of a real speaker, and the person accountable for that representation is you. Drafts-first means you review timecode-traced clips, hooks and captions, request corrections or revisions, and approve exactly what gets exported. Nothing is published, posted or scheduled by default — approval is the control that keeps a faithful library from becoming an embarrassing one.
+
+
+What happens to my recordings after processing?
+
+
+Your recordings, transcripts and draft libraries are confidential delivery data: never used to train models, never published, and never used in marketing without your separate, specific written permission for that asset. Under the published terms, source media is deleted 30 days after its draft library is delivered (sooner on request), and transcripts and draft libraries are kept while a subscription is active and for 90 days after it ends, then deleted.
+
+
+Keep reading
+
+
+ClipTavera — content repurposing studio
+
+
+how the ClipTavera workflow works
+
+
+ClipTavera plans and pre-launch pricing
+
+
+explore the interactive clip review demo
+
+
+ClipTavera terms, privacy and rights gate
+
+
+how to turn a podcast episode into short-form video clips
+
+
+how to repurpose a webinar into short clips and social posts
